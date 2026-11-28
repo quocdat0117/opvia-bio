@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPVIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&display=swap">
+<style>
+:root{--navy:#13294F;--navy2:#1D3A6B;--gold:#E2B04A;--gold2:#F2CF7E;--ink:#0E1C36;--mute:#5B6680}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#0B1A33}
+body{font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;justify-content:center}
+a{text-decoration:none;color:inherit}
+.page{width:100%;max-width:440px;background:var(--gold);min-height:100vh;position:relative;overflow:hidden}
+.hero{background:var(--navy);color:#fff;padding:44px 24px 74px;position:relative;text-align:center}
+.hero:before{content:"";position:absolute;inset:0;background:
+ radial-gradient(420px 220px at 85% -10%,rgba(226,176,74,.28),transparent 70%),
+ repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 36px),
+ repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 36px)}
+.hero>*{position:relative}
+.word{font-weight:900;font-size:58px;letter-spacing:.09em;color:var(--gold);line-height:1;padding-left:.09em}
+.tag{margin-top:12px;font-size:15px;font-weight:600;color:#D5DCEA;line-height:1.5}
+.tag b{color:#fff;font-weight:800}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:44px;display:block}
+.wrap{padding:0 18px 30px;margin-top:-46px;position:relative;display:flex;flex-direction:column;gap:12px}
+.feat{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(14,28,54,.28)}
+.shot{position:relative;height:172px;overflow:hidden;background:#F3F5F9}
+.mosaic{position:absolute;inset:14px 14px 0;display:grid;grid-template-columns:repeat(8,1fr);grid-auto-rows:34px;gap:3px;grid-auto-flow:dense}.mosaic i{border-radius:4px;display:block}.shot img{width:100%;height:100%;object-fit:cover;object-position:100% 22%;display:block}
+.shot:after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:linear-gradient(transparent,#fff)}
+.badge{position:absolute;top:12px;left:12px;z-index:2;background:var(--navy);color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.08em;padding:6px 10px;border-radius:999px}
+.fbody{padding:4px 18px 18px}
+.ftitle{font-size:24px;font-weight:900;color:var(--navy);letter-spacing:-.01em}
+.fsub{font-size:14px;color:var(--mute);font-weight:500;margin-top:2px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:14px 0 16px}
+.chip{display:flex;align-items:center;gap:7px;background:#F3F5F9;border-radius:10px;padding:9px 10px;font-size:12.5px;font-weight:700;color:var(--navy)}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);color:#fff;border-radius:14px;padding:15px;font-weight:800;font-size:15.5px}
+.cta span{color:var(--gold)}
+.lbl{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--navy);opacity:.75;margin:10px 4px 0}
+.row{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:13px 14px;box-shadow:0 3px 0 rgba(19,41,79,.18);transition:transform .15s}
+.row:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(19,41,79,.18)}
+.ic{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex:none}
+.tx{flex:1;min-width:0}
+.t1{font-size:15.5px;font-weight:800;color:var(--navy);line-height:1.3}
+.t2{font-size:12.5px;color:var(--mute);font-weight:500;margin-top:2px}
+.ar{flex:none;color:var(--navy);opacity:.45}
+.dark{background:var(--navy);box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.dark .t1{color:#fff}.dark .t2{color:#AEB9CF}.dark .ar{color:var(--gold);opacity:1}
+.acc{outline:2px solid #13294F}.acc .ic{background:#E2B04A!important}.soon{opacity:.92;cursor:default}
+.pill{flex:none;font-size:11px;font-weight:800;color:var(--navy);background:var(--gold2);padding:5px 9px;border-radius:999px}
+.foot{margin-top:10px;text-align:center;font-size:11.5px;line-height:1.6;color:#4A3A12;font-weight:500}
+</style>
+</head>
+<body>
+<div class="page">
+ <header class="hero">
+  <div class="word">OPVIA</div>
+  <p class="tag">Công cụ và cộng đồng cho<br><b>nhà đầu tư chứng khoán</b></p>
+  <svg class="wave" viewBox="0 0 440 44" preserveAspectRatio="none"><path d="M0 44V18C90 40 180 2 270 14S400 34 440 20V44Z" fill="#E2B04A"/></svg>
+ </header>
+
+ <main class="wrap">
+  <a class="feat" href="https://brokerdesk.opvia.vn">
+   <div class="shot"><div class="mosaic"><i style="grid-column:span 3;grid-row:span 2;background:#56B97A"></i><i style="grid-column:span 2;grid-row:span 2;background:#2BA45E"></i><i style="grid-column:span 2;grid-row:span 1;background:#E9A3A3"></i><i style="grid-column:span 1;grid-row:span 1;background:#1E8E4E"></i><i style="grid-column:span 1;grid-row:span 1;background:#8CCB9E"></i><i style="grid-column:span 2;grid-row:span 1;background:#56B97A"></i><i style="grid-column:span 1;grid-row:span 2;background:#1E8E4E"></i><i style="grid-column:span 1;grid-row:span 1;background:#8CCB9E"></i><i style="grid-column:span 2;grid-row:span 1;background:#1E8E4E"></i><i style="grid-column:span 1;grid-row:span 1;background:#8CCB9E"></i><i style="grid-column:span 1;grid-row:span 1;background:#1E8E4E"></i><i style="grid-column:span 1;grid-row:span 1;background:#1E8E4E"></i><i style="grid-column:span 2;grid-row:span 1;background:#8CCB9E"></i><i style="grid-column:span 1;grid-row:span 1;background:#3C9A5F"></i><i style="grid-column:span 1;grid-row:span 1;background:#2BA45E"></i><i style="grid-column:span 1;grid-row:span 1;background:#2BA45E"></i><i style="grid-column:span 1;grid-row:span 1;background:#E9A3A3"></i><i style="grid-column:span 2;grid-row:span 1;background:#A7D7B5"></i><i style="grid-column:span 1;grid-row:span 1;background:#C9D3CF"></i><i style="grid-column:span 1;grid-row:span 1;background:#56B97A"></i><i style="grid-column:span 1;grid-row:span 1;background:#A7D7B5"></i><i style="grid-column:span 1;grid-row:span 1;background:#1E8E4E"></i><i style="grid-column:span 1;grid-row:span 1;background:#3C9A5F"></i><i style="grid-column:span 1;grid-row:span 1;background:#56B97A"></i></div></div>
+   <div class="fbody">
+    <div class="ftitle">BrokerDesk</div>
+    <div class="fsub">Phân tích chứng khoán bằng dữ liệu</div>
+    <div class="chips">
+     <div class="chip"><i></i>Bản đồ nhiệt</div>
+     <div class="chip"><i></i>Sức mạnh giá RS</div>
+     <div class="chip"><i></i>Backtest chiến lược</div>
+     <div class="chip"><i></i>Hỏi Claude qua MCP</div>
+    </div>
+    <div class="cta">Truy cập brokerdesk.opvia.vn <span>→</span></div>
+   </div>
+  </a>
+
+  <div class="lbl">TÀI KHOẢN VÀ HỢP TÁC</div>
+
+  <a class="row acc" href="https://qrbr.kbsec.com.vn/?custId=0101001422&amp;sign=27f62a0e-cbee-42b6-868c-6db8b5953645">
+   <div class="ic" style="background:#EEF1F6"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#13294F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/><path d="M18 4v4M16 6h4"/></svg></div>
+   <div class="tx"><div class="t1">Mở tài khoản KBSV</div><div class="t2">Mở tài khoản chứng khoán online</div></div>
+   <svg class="ar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+  </a>
+
+  <a class="row dark" href="https://kbsv-dcc.gitbook.io/cam-nang-hanh-nghe-dsf-2.0">
+   <div class="ic" style="background:var(--gold)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#13294F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></svg></div>
+   <div class="tx"><div class="t1">Trở thành CTV chứng khoán tại KBSV cùng Opvia</div><div class="t2">Xem cẩm nang hành nghề</div></div>
+   <svg class="ar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+  </a>
+
+  <div class="lbl">KẾT NỐI VỚI OPVIA</div>
+
+  <a class="row" href="https://zalo.me/g/tqstfs047">
+   <div class="ic" style="background:#0068FF"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 13.6c2.9.2 5 2.2 5 5"/></svg></div>
+   <div class="tx"><div class="t1">Cộng đồng Zalo</div><div class="t2">Trao đổi thị trường mỗi ngày</div></div>
+   <svg class="ar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+  </a>
+
+  <a class="row" href="https://www.youtube.com/@OpviaVN">
+   <div class="ic" style="background:#FF0033"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M9.5 7.8v8.4l7-4.2z" fill="#fff"/></svg></div>
+   <div class="tx"><div class="t1">YouTube @OpviaVN</div><div class="t2">Video kiến thức và hướng dẫn</div></div>
+   <svg class="ar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+  </a>
+
+  <a class="row" href="https://www.facebook.com/profile.php?id=61589997998096">
+   <div class="ic" style="background:#1877F2"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z" fill="#fff"/></svg></div>
+   <div class="tx"><div class="t1">Fanpage Opvia</div><div class="t2">Bản tin và cập nhật mới</div></div>
+   <svg class="ar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+  </a>
+
+  <p class="foot">Nội dung chia sẻ công cụ và kiến thức,<br>không phải khuyến nghị đầu tư.</p>
+ </main>
+</div>
+</body>
+</html>
